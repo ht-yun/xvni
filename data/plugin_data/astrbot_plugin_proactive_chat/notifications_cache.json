@@ -1,0 +1,29 @@
+{
+    "last_sync_at": "2026-04-27T01:35:14.845637Z",
+    "items": [
+        {
+            "id": 5,
+            "app_id": 2,
+            "title": "请为我们的插件投票❤️",
+            "content": "主动消息插件正在参加 第一期 桐谷霁屿 X AstrBot 优秀插件开发者赞助计划！\n\n请为主动消息插件投一票谢谢喵～\n请为主动消息插件投一票谢谢喵～\n\nhttps://docs.qq.com/sheet/DS0x0VGJ4enNWakNh?tab=BB08J2（第一期投票入口）\n\n你也可以为参加评选的其他喜欢的插件投票～每个IP地址每天最多可投3票，但对同一个插件每天只能投1票。\n\n<img width=\"703\" height=\"455\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d177e407-07f3-43fc-94e7-47af96fd2151\" />",
+            "type": "NOTICE",
+            "created_at": "2026-04-08T10:50:13.111066Z",
+            "is_active": true,
+            "content_format": "markdown"
+        },
+        {
+            "id": 3,
+            "app_id": 2,
+            "title": "主动消息通知系统 Markdown 全量测试",
+            "content": "# 主动消息通知系统 Markdown 全量测试\n\n这是一段普通正文，用来验证基础段落、自动换行、中文排版和整体主题风格是否正常。\n\n---\n\n## 1. 文本强调测试\n\n请确认以下格式是否都能正常渲染：\n\n- 这是 **粗体文本**\n- 这是 *斜体文本*\n- 这是 ~~删除线文本~~\n- 这是 **粗体里包含 `inline code` 的测试**\n- 这是带有 [外部链接](https://example.com/docs/notification-test) 的文本\n- 这是带有 [站内链接](/admin/notifications) 的文本\n- 这是带有 [锚点链接](#markdown-test-anchor) 的文本\n\n---\n\n## 2. 行内代码测试\n\n请检查这些行内代码是否呈现为你们当前主题下的 pill 风格：\n\n- 配置字段：`content_format`\n- 类型代码：`UPDATE`\n- 版本号：`v0.1.5.6`\n- Windows 路径：`F:\\tools\\AstrBot\\data\\plugins`\n- JSON 片段：`{\"ok\": true, \"mode\": \"markdown\"}`\n\n---\n\n## 3. 无序列表测试\n\n- 第一项：用于验证 `ul` 样式\n- 第二项：包含 **粗体** 与 *斜体*\n- 第三项：包含行内代码 `notification-md`\n- 第四项：包含链接 [查看文档](https://example.com/markdown)\n\n## 4. 有序列表测试\n\n1. 第一步：后端返回通知正文\n2. 第二步：前端识别 `content_format`\n3. 第三步：优先使用 Markdown 解析器\n4. 第四步：异常时回退 fallback 渲染器\n\n---\n\n## 5. 引用块测试\n\n> 这是一级引用块。\n> 用于测试主色边框、背景层次和段落排版。\n\n> 引用块里也可以包含 **强调文本**、`inline code` 和 [链接](https://example.com/quote)。\n\n---\n\n## 6. 代码块测试\n\n下面是一个 JSON 代码块：\n\n```json\n{\n  \"id\": 999,\n  \"title\": \"Markdown 渲染测试\",\n  \"content_format\": \"markdown\",\n  \"type\": \"UPDATE\",\n  \"is_active\": true,\n  \"meta\": {\n    \"theme\": \"md3\",\n    \"fallback\": true\n  }\n}\n```\n\n下面是一个 JavaScript 代码块：\n\n```js\nfunction renderNotificationContent(item) {\n    const format = String(item?.content_format || 'text').trim().toLowerCase();\n    return format === 'markdown' ? 'render as markdown' : 'render as text';\n}\n```\n\n下面是一个 Bash 风格代码块：\n\n```bash\ncurl -X GET \"https://example.com/api/v1/plugin/notifications/updates?plugin_version=0.1.5.6\"\n```\n\n---\n\n## 7. 表格测试\n\n| 字段名 | 类型 | 示例值 | 说明 |\n| :-- | :-- | :-- | :-- |\n| `id` | `number` | `1001` | 通知唯一标识 |\n| `title` | `string` | `Markdown 测试` | 通知标题 |\n| `content_format` | `string` | `markdown` | 正文格式 |\n| `type` | `string` | `UPDATE` | 前端映射标签 |\n| `created_at` | `string` | `2026-03-28T08:00:00Z` | ISO 时间 |\n\n---\n\n## 8. 混合内容测试\n\n下面是一段混合内容：\n\n- 列表项 A\n- 列表项 B，里面有 `inline code`\n- 列表项 C，里面有 [链接](https://example.com/mixed)\n\n> 混合内容中的引用块：\n> 请确认引用块里的 **强调**、`代码`、链接 [点这里](https://example.com/inside-quote) 都正常。\n\n接下来是一小段普通文字，验证在复杂块之间的段落间距是否自然。\n\n---\n\n## 9. 边界内容测试\n\n空行之后应保持正常段落间距。\n\n这是一个很长很长很长很长很长很长很长很长很长很长的连续字符串，用于测试自动换行：\n`abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_long_long_long_long_long_long_long`\n\n这是一个包含特殊字符的片段：\n`<script>alert(\"xss-test\")</script>`\n\n理论上它应该被当作普通代码内容安全显示，而不是执行。\n\n---\n\n## 10. 结尾测试\n\n如果你能看到下面这些内容都正常：\n\n- 标题层级正常\n- 引用块有样式\n- 行内代码是主题化的\n- 代码块有面板感\n- 表格可滚动且有表头样式\n- 链接可点击但危险协议被拦截\n- 删除线、粗体、斜体都正常\n\n那么这次 Markdown 渲染测试基本就通过啦。",
+            "type": "TEST",
+            "created_at": "2026-03-28T08:11:14.609731Z",
+            "is_active": true,
+            "content_format": "markdown"
+        }
+    ],
+    "read_map": {
+        "5": true,
+        "3": true
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "default:FriendMessage:A0372992A6E234744C5F23AD3E5D1A02": {
+        "self_id": "qq_official",
+        "last_message_time": 1777172806.085594,
+        "unanswered_count": 26
+    },
+    "default:FriendMessage:6627736FA16417C111D85716593A7D11": {
+        "self_id": "qq_official",
+        "last_message_time": 1776512685.7915714
+    },
+    "default:FriendMessage:1FCAF86CA05747E1742CD0E2E74303CF": {
+        "self_id": "qq_official",
+        "last_message_time": 1776523637.3778048
+    },
+    "default:FriendMessage:3196786507": {
+        "self_id": "1098761726",
+        "last_message_time": 1777218309.1395552,
+        "unanswered_count": 10,
+        "next_trigger_time": 1777254826.0049512,
+        "last_scheduled_at": 1777253026.0049512,
+        "last_schedule_min_interval_seconds": 1800,
+        "last_schedule_max_interval_seconds": 1800,
+        "last_schedule_random_interval_seconds": 1800
+    },
+    "default:GroupMessage:1137151671": {
+        "self_id": "1098761726",
+        "last_message_time": 1777221188.5343788
+    },
+    "default:GroupMessage:195260107": {
+        "self_id": "1098761726",
+        "last_message_time": 1777221438.3133883
+    },
+    "default:GroupMessage:167263179": {
+        "self_id": "1098761726",
+        "last_message_time": 1777218402.6582174
+    },
+    "default:FriendMessage:2132374445": {
+        "self_id": "1098761726",
+        "last_message_time": 1777218529.3964753
+    },
+    "default:GroupMessage:1074471035": {
+        "self_id": "1098761726",
+        "last_message_time": 1777221315.3677216
+    },
+    "default:GroupMessage:1064922005": {
+        "self_id": "1098761726",
+        "last_message_time": 1777218862.7887862
+    }
+}
